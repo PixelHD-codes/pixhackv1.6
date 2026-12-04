@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "pixhack",
+  "version": "${version}",
+  "name": "PIX HACK v1.6",
+  "description": "Fokussierte Client-Mod fuer Minecraft 1.21.11 (Fabric): Einstellbare KillAura (mit Immer-Crit & Auto-Rotation) und einstellbares Fliegen (Normal / PaperMC / Ultra-Stealth).",
+  "authors": [
+    "PixelHD-Codes",
+    "PixHack"
+  ],
+  "license": "MIT",
+  "icon": "assets/pixhack/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.pixhack.PixHackClient"
+    ]
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [
+        "client"
+      ]
+    }
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
